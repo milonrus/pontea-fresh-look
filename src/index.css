@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=Orbitron:wght@500;700;800&family=Chakra+Petch:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Karla:wght@400;500;700&family=Bebas+Neue&family=Barlow+Condensed:wght@400;500;700&family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+:root {
+  --brand: #00288c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: #0f172a;
+  background: #f8fafc;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.font-display-1 {
+  font-family: 'Syne', sans-serif;
+}
+
+.font-body-1 {
+  font-family: 'IBM Plex Sans', sans-serif;
+}
+
+.font-display-2 {
+  font-family: 'Orbitron', sans-serif;
+}
+
+.font-body-2 {
+  font-family: 'Chakra Petch', sans-serif;
+}
+
+.font-display-3 {
+  font-family: 'Fraunces', serif;
+}
+
+.font-body-3 {
+  font-family: 'Karla', sans-serif;
+}
+
+.font-display-4 {
+  font-family: 'Bebas Neue', sans-serif;
+}
+
+.font-body-4 {
+  font-family: 'Barlow Condensed', sans-serif;
+}
+
+.font-display-5 {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.font-body-5 {
+  font-family: 'Manrope', sans-serif;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-rise {
+  animation: rise 700ms ease-out both;
+}
+
+.animate-rise-delayed {
+  animation: rise 700ms 120ms ease-out both;
+}
